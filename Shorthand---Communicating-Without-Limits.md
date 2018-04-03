@@ -1,4 +1,11 @@
-Shorthand desires to be a paradigm shifting way to communicate artfully and logically via a fluid use of gestures, voice, and perhaps eye movement. At its very heart, Shorthand is a project inspired by my Grandson, Camden. Camden was born without limbs, a condition known as phocomelia syndrome. He does have some upper arms though and that's where this project comes into the story. Without further adieu, the original concept outlined below:
+Shorthand desires to be a paradigm shifting way to communicate artfully and logically via a fluid use of gestures, voice, and perhaps eye movement. At its very heart, Shorthand is a project inspired by my Grandson, Camden. Camden was born without limbs, a condition known as phocomelia syndrome. He does have some upper arms though and that's where this project comes into the story. It is has been a dream since birth to see Camden and those with similar conditions be able to:
+1. Grow new or regenerate limbs 
+1. Have robot arms and legs!
+1. Be able to function in this world a little better through the use of artful creativity, technology, and community
+
+This is a project with the heart to do just that. Give Camden limbs in a metaphoric sense by providing a method of arm control inputs (gestures) that translate to keyboard keystrokes, or phonetics, or a number of different language outputs.
+
+Without further adieu, the original concept outlined below:
 
 
 **Applicability**: Physically disabled / people with limited range of movement / alternative keyboard option / 3D virtual navigation / mouse
