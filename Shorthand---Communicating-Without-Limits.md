@@ -1,0 +1,25 @@
+Shorthand desires to be a paradigm shifting way to communicate artfully and logically via a fluid use of gestures, voice, and perhaps eye movement. At its very heart, Shorthand is a project inspired by my Grandson, Camden. Camden was born without limbs, a condition known as phocomelia syndrome. He does have some upper arms though and that's where this project comes into the story. Without further adieu, the original concept outlined below:
+
+
+**Applicability**: Physically disabled / people with limited range of movement / alternative keyboard option / 3D virtual navigation / mouse
+
+**Design**: Lightweight, acrylic or other plastic enclosure to house two joysticks with five points of movement each (left,right,up,down,press).  Possibly add “function” buttons. Joysticks/buttons connected via usb interface unit to a Raspberry Pi 3B or greater. Joystick position and combination of the two joystick positions simultaneously translates to a unique “keyboard key press”. Buttons can be used to serve as shift keys, key caps, alt key, macro combination or app launcher keys, etc. 
+
+Interface switch to voice dictation through existing Google Voice API. 
+
+**Operating System**: Google AIY Raspbian image 
+
+**Programming Languages required**: Python 
+
+**Parts**: 
+* Raspberry Pi 3B or newer
+* Google AIY Voice Kit
+* 2 each 5-position switch joysticks 
+* 10 each arcade button switches (led optional)
+* 1 usb / switch interface kit
+
+**Equipment / Consumables**:
+* Soldering iron
+* Solder
+* HDMI monitor
+* Keyboard / Mouse
